@@ -1,22 +1,21 @@
-# Examination Registration System:
+**College Examination Registration System**
 
-Built my first Python GUI-based Examination Registration System during my first semester as an academic project. This project inspired me to explore and develop more software projects.
+A Python GUI prototype built during my first semester, simulating a college semester exam registration form — inspired by the real registration process at M.O.P. Vaishnav College.
 
-## Project Overview:
-Inspired by my college registration process, I created a GUI-based system using Python. The project includes:
+**About the Project:**
+This project was built as a creative academic assignment using Python's Tkinter library. The interface simulates how a student would register for semester exams — selecting subjects, entering details, and submitting the form.
 
-- Form controls and user input fields
-- Input validation
-- Interactive GUI components
-- Examination registration simulation
+**Features:**
+Student name and register number input fields
+Semester selection using radio buttons
+Subject selection using checkboxes
+Submit button with confirmation message
+Tech Stack
+Python
+Tkinter (GUI)
 
-## Learning Outcomes:
-- Python GUI development
-- User interface design
-- Form validation
-- Event handling and user interaction
-
-## Project Files:
-- Project Report (PDF)
-- GUI Screenshots
-- Source Code Screenshots
+**What I Learned:**
+Python GUI development using Tkinter
+Designing user-friendly form interfaces
+Implementing event handling and input validation
+Translating a real-world process into a functional prototype
